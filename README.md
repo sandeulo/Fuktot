@@ -55,46 +55,46 @@
 ## Fonctionnalités
 
 ### 🪶 Windows allégé, prêt à l'emploi
-| | |
-|---|---|
-| **Performances** | Mode performances élevées, priorité aux jeux pour le processeur et la carte graphique, souris sans accélération. |
-| **Sans superflu** | Télémétrie, widgets, Copilot, pubs, suggestions et services inutiles coupés. Les applis préinstallées inutiles sont retirées ; le Store, Xbox et les outils de base restent. |
-| **Brave allégé** | Brave est installé tout seul, sans récompenses, crypto, portefeuille, VPN, IA, News ni statistiques envoyées. Le bloqueur de pubs et les mises à jour restent. Seul l'installeur officiel signé est accepté. |
-| **Connexion automatique** | La machine arrive directement sur son bureau, avec le nom de compte de ton choix. |
+<table>
+  <tr><td width="200"><b>Performances</b></td><td>Mode performances élevées, priorité aux jeux pour le processeur et la carte graphique, souris sans accélération.</td></tr>
+  <tr><td width="200"><b>Sans superflu</b></td><td>Télémétrie, widgets, Copilot, pubs, suggestions et services inutiles coupés. Les applis préinstallées inutiles sont retirées ; le Store, Xbox et les outils de base restent.</td></tr>
+  <tr><td width="200"><b>Brave allégé</b></td><td>Brave est installé tout seul, sans récompenses, crypto, portefeuille, VPN, IA, News ni statistiques envoyées. Le bloqueur de pubs et les mises à jour restent. Seul l'installeur officiel signé est accepté.</td></tr>
+  <tr><td width="200"><b>Connexion automatique</b></td><td>La machine arrive directement sur son bureau, avec le nom de compte de ton choix.</td></tr>
+</table>
 
 ### 🖥️ L'écran de la machine
-| | |
-|---|---|
-| **Fenêtre ou plein écran** | Une fenêtre Windows normale, ou le plein écran avec Ctrl+Alt+Entrée. |
-| **Toujours net** | L'image prend toute seule la taille exacte de la fenêtre, sans bandes noires, quel que soit ton écran. |
-| **Entre ton PC et la machine** | Copier-coller dans les deux sens, glisser-déposer de fichiers et de dossiers vers la machine. |
+<table>
+  <tr><td width="200"><b>Fenêtre ou plein écran</b></td><td>Une fenêtre Windows normale, ou le plein écran avec Ctrl+Alt+Entrée.</td></tr>
+  <tr><td width="200"><b>Toujours net</b></td><td>L'image prend toute seule la taille exacte de la fenêtre, sans bandes noires, quel que soit ton écran.</td></tr>
+  <tr><td width="200"><b>Entre ton PC et la machine</b></td><td>Copier-coller dans les deux sens, glisser-déposer de fichiers et de dossiers vers la machine.</td></tr>
+</table>
 
 ### 🌐 Réseau, au choix pour chaque machine
-| | |
-|---|---|
-| **Par la connexion du PC (NAT)** | La machine sort sur Internet comme ton PC. Aucun réglage. |
-| **Par une carte précise** | Ethernet, Wi-Fi, téléphone en partage de connexion USB… La machine a sa propre adresse et sort par cette carte. Chaque machine peut avoir la sienne. |
-| **Tous les détails** | Adresse de la machine, réseau privé, carte et routeur par où elle sort, et la liste des cartes réseau du PC. |
-| **Redirections de port** | Ouvre un port de la machine depuis ton PC. |
+<table>
+  <tr><td width="200"><b>Par la connexion du PC (NAT)</b></td><td>La machine sort sur Internet comme ton PC. Aucun réglage.</td></tr>
+  <tr><td width="200"><b>Par une carte précise</b></td><td>Ethernet, Wi-Fi, téléphone en partage de connexion USB… La machine a sa propre adresse et sort par cette carte. Chaque machine peut avoir la sienne.</td></tr>
+  <tr><td width="200"><b>Tous les détails</b></td><td>Adresse de la machine, réseau privé, carte et routeur par où elle sort, et la liste des cartes réseau du PC.</td></tr>
+  <tr><td width="200"><b>Redirections de port</b></td><td>Ouvre un port de la machine depuis ton PC.</td></tr>
+</table>
 
 ### 🗂️ Plusieurs machines
-| | |
-|---|---|
-| **Tout démarrer** | Toutes les machines en un clic, l'une après l'autre pour ménager la carte graphique. |
-| **Cloner** | Une copie complète d'une machine, prête à l'emploi. |
-| **Raccourcis** | Un raccourci clavier par machine pour ramener son écran de n'importe où, et un raccourci sur le bureau qui la démarre. |
-| **Nom et couleur** | Pour reconnaître chaque machine d'un coup d'œil. |
-| **Consommation en direct** | Processeur et mémoire affichés sous chaque machine dans la liste. |
-| **Arrière-plan léger** | Moins d'images par seconde pour les écrans que tu ne regardes pas : la carte graphique respire. |
+<table>
+  <tr><td width="200"><b>Tout démarrer</b></td><td>Toutes les machines en un clic, l'une après l'autre pour ménager la carte graphique.</td></tr>
+  <tr><td width="200"><b>Cloner</b></td><td>Une copie complète d'une machine, prête à l'emploi.</td></tr>
+  <tr><td width="200"><b>Raccourcis</b></td><td>Un raccourci clavier par machine pour ramener son écran de n'importe où, et un raccourci sur le bureau qui la démarre.</td></tr>
+  <tr><td width="200"><b>Nom et couleur</b></td><td>Pour reconnaître chaque machine d'un coup d'œil.</td></tr>
+  <tr><td width="200"><b>Consommation en direct</b></td><td>Processeur et mémoire affichés sous chaque machine dans la liste.</td></tr>
+  <tr><td width="200"><b>Arrière-plan léger</b></td><td>Moins d'images par seconde pour les écrans que tu ne regardes pas : la carte graphique respire.</td></tr>
+</table>
 
 ### 🛡️ Au quotidien
-| | |
-|---|---|
-| **Instantanés** | Reviens en arrière en un clic, à la main ou chaque semaine automatiquement. |
-| **Vérifier ce PC** | Fuktot contrôle la virtualisation, Hyper-V, la carte graphique, le pilote et la place sur le disque, et dit quoi faire. |
-| **Mises à jour signées** | Une fenêtre te prévient dès qu'une version sort. Fuktot vérifie la signature avant d'installer quoi que ce soit. |
-| **Arrêt propre** | Les machines s'éteignent proprement quand tu éteins le PC. |
-| **Journal de diagnostic** | En un clic, sans ton nom ni celui de ton PC. Rien n'est envoyé nulle part. |
+<table>
+  <tr><td width="200"><b>Instantanés</b></td><td>Reviens en arrière en un clic, à la main ou chaque semaine automatiquement.</td></tr>
+  <tr><td width="200"><b>Vérifier ce PC</b></td><td>Fuktot contrôle la virtualisation, Hyper-V, la carte graphique, le pilote et la place sur le disque, et dit quoi faire.</td></tr>
+  <tr><td width="200"><b>Mises à jour signées</b></td><td>Une fenêtre te prévient dès qu'une version sort. Fuktot vérifie la signature avant d'installer quoi que ce soit.</td></tr>
+  <tr><td width="200"><b>Arrêt propre</b></td><td>Les machines s'éteignent proprement quand tu éteins le PC.</td></tr>
+  <tr><td width="200"><b>Journal de diagnostic</b></td><td>En un clic, sans ton nom ni celui de ton PC. Rien n'est envoyé nulle part.</td></tr>
+</table>
 
 ---
 
