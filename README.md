@@ -1,0 +1,138 @@
+<p align="center">
+  <img src="assets/banniere.svg" alt="Fuktot" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/sandeulo/Fuktot/releases/latest"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger-Fuktot-6366F1?style=for-the-badge&logo=windows&logoColor=white" alt="Télécharger"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/sandeulo/Fuktot/releases/latest"><img src="https://img.shields.io/github/v/release/sandeulo/Fuktot?label=version&color=6366F1&style=flat-square" alt="Version"></a>
+  <img src="https://img.shields.io/badge/Windows-11-4FC3F7?style=flat-square&logo=windows&logoColor=white" alt="Windows 11">
+  <img src="https://img.shields.io/badge/carte%20graphique-partag%C3%A9e-B39DFF?style=flat-square" alt="Carte graphique partagée">
+  <img src="https://img.shields.io/badge/mises%20%C3%A0%20jour-sign%C3%A9es-FFB84D?style=flat-square" alt="Mises à jour signées">
+  <img src="https://img.shields.io/badge/langue-fran%C3%A7ais-E07BF0?style=flat-square" alt="Français">
+</p>
+
+<p align="center">
+  <b>Des machines virtuelles Windows 11 qui utilisent ta vraie carte graphique.</b><br>
+  Tu donnes une ISO, Fuktot s'occupe de tout le reste.
+</p>
+
+<p align="center">
+  <img src="assets/apercu.png" alt="Aperçu de Fuktot" width="900">
+</p>
+
+---
+
+## ✨ Pourquoi Fuktot
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🎮 Vraie carte graphique</h3>
+      Chaque machine reçoit une part de ta carte. La 3D et les jeux tournent pour de vrai, pas sur un bureau lent.
+    </td>
+    <td width="33%" valign="top">
+      <h3>⚡ Prête toute seule</h3>
+      Windows s'installe et s'allège sans toi. Un navigateur Brave sans superflu est installé aussi.
+    </td>
+    <td width="33%" valign="top">
+      <h3>🧭 Simple</h3>
+      Tout est en français et expliqué. Un clic pour démarrer, un clic pour ouvrir l'écran.
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🚀 Démarrer
+
+1. **[Télécharge l'installeur](https://github.com/sandeulo/Fuktot/releases/latest)** (`fuktot-setup-….exe`) et lance-le.
+2. Ouvre **Fuktot** : il vérifie que ton PC est prêt.
+3. Clique sur **Nouvelle machine**, choisis ton **ISO de Windows 11**, puis **Créer la VM**.
+4. Quelques minutes plus tard, la machine arrive sur son bureau, prête à l'emploi.
+
+> [!TIP]
+> Si Windows affiche **« Windows a protégé votre ordinateur »**, clique sur **Informations complémentaires → Exécuter quand même**.
+
+---
+
+## 🧩 Ce que tu peux faire
+
+| | Fonction | En bref |
+|:-:|---|---|
+| 🖥️ | **Écran de la machine** | En fenêtre ou en plein écran (`Ctrl + Alt + Entrée`). L'image prend la taille de la fenêtre |
+| 📋 | **Copier-coller** | Du texte, dans les deux sens |
+| 📂 | **Glisser-déposer** | Des fichiers et des dossiers, de ton PC vers la machine |
+| 🌐 | **Réseau au choix** | Par la connexion du PC, ou par la carte de ton choix (Ethernet, Wi-Fi, téléphone) |
+| 🗂️ | **Plusieurs machines** | Les démarrer en un clic, les cloner, leur donner un nom et une couleur |
+| ⌨️ | **Raccourci par machine** | Une combinaison de touches (par exemple `Ctrl + Alt + 1`) qui affiche tout de suite l'écran de cette machine, même depuis une autre fenêtre |
+| 📊 | **Consommation en direct** | Le processeur et la mémoire de chaque machine |
+| 📶 | **Données Internet** | Le débit en direct de chaque machine, et ce qu'elle a utilisé ce mois-ci et aujourd'hui. Une alerte te prévient si elle dépasse ton forfait (partage 4G/5G) |
+| 🙈 | **Aperçu masquable** | Un clic sur l'œil cache l'aperçu de l'écran d'une machine dans Fuktot |
+| ⏪ | **Instantanés** | Revenir en arrière en un clic, ou chaque semaine automatiquement |
+
+---
+
+## 💎 Pensé pour être tranquille
+
+- 🪶 **Windows allégé** : sans télémétrie, pubs, widgets ni Copilot. Le Store et Xbox restent.
+- 🦁 **Brave allégé** : sans crypto, portefeuille, VPN ni IA. Le bloqueur de pubs reste.
+- 🧊 **Démarrage en douceur** : la carte graphique est ménagée pendant que la machine démarre. Son écran s'affiche après environ 30 secondes.
+- 🩺 **Vérifier ce PC** : Fuktot contrôle la virtualisation, Hyper-V, le pilote graphique et la place sur le disque.
+- 🔄 **Mises à jour** : proposées toutes seules et signées. Fuktot refuse toute version qui ne vient pas d'ici.
+- 🔌 **Arrêt propre** : les machines s'éteignent correctement quand tu éteins le PC.
+
+---
+
+## 📋 Ce qu'il faut
+
+Un PC sous **Windows 11** avec une carte graphique, c'est tout. Au premier lancement, Fuktot vérifie le reste et te dit quoi faire si besoin.
+
+- 🪟 **Windows 11**, Famille ou Pro. Pro sert seulement à choisir par quelle carte réseau une machine sort sur Internet.
+- 🎮 **Une carte graphique** NVIDIA, AMD ou Intel, avec son pilote à jour. Une puce graphique intégrée au processeur marche aussi.
+- 💾 **De la place sur le disque** : environ 30 à 40 Go par machine.
+- 🧠 **De la mémoire** : tu choisis combien chaque machine en utilise (4 à 8 Go, c'est bien). Elle ne la prend que quand elle est allumée.
+
+> [!TIP]
+> La virtualisation est déjà activée sur la plupart des PC récents. Sinon, Fuktot te le signale et t'explique comment faire.
+
+> [!NOTE]
+> Fuktot s'appuie sur la virtualisation intégrée à Windows. Elle reste active même quand aucune machine ne tourne. En général, la différence ne se sent pas. Quelques jeux avec un anti-triche, ou d'autres logiciels de machines virtuelles (VMware, VirtualBox), peuvent par contre mal le prendre.
+
+---
+
+## ❓ Questions fréquentes
+
+<details>
+<summary><b>Le PC se fige au démarrage d'une machine</b></summary>
+<br>
+Mets Fuktot à jour : la version 1.5.4 ménage la carte graphique au démarrage. Si ça arrive encore, tu peux essayer de désactiver la <i>planification GPU accélérée</i> (Paramètres → Système → Affichage → Graphiques), puis redémarrer le PC. Ce n'est pas obligatoire.
+</details>
+
+<details>
+<summary><b>Passer une machine sur le partage de connexion de mon téléphone</b></summary>
+<br>
+Branche le téléphone en USB et active le partage de connexion. Dans l'onglet <b>Réseau</b> de la machine, choisis le téléphone dans <b>Sortie Internet</b>, puis clique sur <b>Enregistrer le réseau</b>.
+</details>
+
+<details>
+<summary><b>J'ai mis à jour le pilote de ma carte graphique</b></summary>
+<br>
+Redémarre tes machines : elles prennent le nouveau pilote au démarrage.
+</details>
+
+<details>
+<summary><b>Un autre problème ?</b></summary>
+<br>
+Ouvre <b>Réglages</b>. <b>Vérifier ce PC</b> dit ce qui manque. <b>Créer le journal</b> donne un fichier à joindre à ta demande, sans ton nom ni celui de ton PC.
+</details>
+
+---
+
+<p align="center">
+  <a href="https://github.com/sandeulo/Fuktot/releases/latest"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger%20la%20derni%C3%A8re%20version-6366F1?style=for-the-badge&logo=windows&logoColor=white" alt="Télécharger"></a>
+  <br><br>
+  <sub>Windows 11 · basé sur <a href="https://github.com/ruxnlabs/guesthouse">Guesthouse</a> · <a href="https://github.com/sandeulo/Fuktot/releases">historique des versions</a></sub>
+</p>
