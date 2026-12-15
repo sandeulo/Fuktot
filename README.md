@@ -1,13 +1,15 @@
 <p align="center">
-  <img src="assets/banniere.svg" alt="Matriochka" width="100%">
+  <img src="assets/banniere.svg" alt="Matriochka — une machine dans ta machine" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://github.com/sandeulo/Matriochka/releases/latest"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger-Matriochka-4338CA?style=for-the-badge&logo=windows&logoColor=white" alt="Télécharger"></a>
+  <a href="https://github.com/sandeulo/Matriochka/releases/latest"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger-Matriochka-4338CA?style=for-the-badge&logo=windows&logoColor=white" alt="Télécharger Matriochka"></a>
+  <a href="#-ce-que-tu-peux-faire"><img src="https://img.shields.io/badge/D%C3%A9couvrir-les%20fonctionnalit%C3%A9s-312E81?style=for-the-badge" alt="Découvrir les fonctionnalités"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/sandeulo/Matriochka/releases/latest"><img src="https://img.shields.io/github/v/release/sandeulo/Matriochka?label=version&color=818CF8&style=flat-square" alt="Version"></a>
+  <a href="https://github.com/sandeulo/Matriochka/releases"><img src="https://img.shields.io/github/downloads/sandeulo/Matriochka/total?label=t%C3%A9l%C3%A9chargements&color=6366F1&style=flat-square" alt="Téléchargements"></a>
   <img src="https://img.shields.io/badge/Windows-11-312E81?style=flat-square&logo=windows&logoColor=white" alt="Windows 11">
   <img src="https://img.shields.io/badge/carte%20graphique-partag%C3%A9e-6366F1?style=flat-square" alt="Carte graphique partagée">
   <img src="https://img.shields.io/badge/mises%20%C3%A0%20jour-sign%C3%A9es-818CF8?style=flat-square" alt="Mises à jour signées">
@@ -20,12 +22,32 @@
   Tu donnes une ISO, Matriochka s'occupe de tout le reste.
 </p>
 
+<p align="center">
+  <sub>
+    <a href="#-démarrer">Démarrer</a> ·
+    <a href="#-ce-que-tu-peux-faire">Fonctionnalités</a> ·
+    <a href="#-ce-quil-faut">Configuration requise</a> ·
+    <a href="#-questions-fréquentes">FAQ</a> ·
+    <a href="https://github.com/sandeulo/Matriochka/releases">Versions</a>
+  </sub>
+</p>
+
 > [!NOTE]
 > **Fuktot s'appelle maintenant Matriochka.** Comme les poupées russes : une machine dans ta machine. La mise à jour arrive toute seule et garde tes machines.
 
 <p align="center">
-  <img src="assets/apercu.png" alt="Aperçu de Matriochka" width="900">
+  <img src="assets/apercu.png" alt="Aperçu de l'interface de Matriochka" width="900">
 </p>
+
+## ✨ En un coup d'œil
+
+| Tu veux… | Matriochka fait… |
+|---|---|
+| 🎮 Jouer ou utiliser la 3D dans une VM | Partager ta vraie carte graphique avec chaque machine |
+| ⚡ Une Windows prête sans y passer la soirée | Installer Windows 11 en français, clavier AZERTY, presque toute seule |
+| 🪶 Un Windows léger | Retirer télémétrie, pubs, widgets et Copilot, en un clic et au choix |
+| 🧭 Ne pas te perdre dans les réglages | Tout expliquer en français, simplement |
+| 🔄 Rester à jour sans y penser | Proposer des mises à jour signées, automatiquement |
 
 ---
 
@@ -136,9 +158,10 @@ Redémarre tes machines : elles prennent le nouveau pilote au démarrage.
 <details>
 <summary><b>Un autre problème ?</b></summary>
 <br>
-Ouvre <b>Réglages</b>. <b>Vérifier ce PC</b> dit ce qui manque. <b>Créer le journal</b> donne un fichier à joindre à ta demande, sans ton nom ni celui de ton PC.
+Ouvre <b>Réglages</b>. <b>Vérifier ce PC</b> dit ce qui manque. <b>Créer le journal</b> donne un fichier à joindre à ta demande, sans ton nom ni celui de ton PC. Tu peux ensuite <a href="https://github.com/sandeulo/Matriochka/issues">ouvrir un ticket ici</a>.
 </details>
 
+---
 
 ## 🙏 Basé sur Guesthouse
 
@@ -157,8 +180,14 @@ Matriochka est un projet personnel, sans lien officiel avec Guesthouse ni avec r
 
 ---
 
+## 🧰 Autre projet du même auteur
+
+[**Kliq**](https://github.com/sandeulo/Kliq) — des macros souris et clavier pour Windows, simples et sans installation : un bouton ou une touche déclenche toute une suite d'actions à ta place.
+
+---
+
 <p align="center">
-  <a href="https://github.com/sandeulo/Matriochka/releases/latest"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger%20la%20derni%C3%A8re%20version-4338CA?style=for-the-badge&logo=windows&logoColor=white" alt="Télécharger"></a>
+  <a href="https://github.com/sandeulo/Matriochka/releases/latest"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger%20la%20derni%C3%A8re%20version-4338CA?style=for-the-badge&logo=windows&logoColor=white" alt="Télécharger la dernière version"></a>
   <br><br>
-  <sub>Windows 11 · version modifiée de <a href="https://github.com/ruxnlabs/guesthouse">Guesthouse</a> (ruxnlabs) · <a href="https://github.com/sandeulo/Matriochka/releases">historique des versions</a></sub>
+  <sub>Windows 11 · version modifiée de <a href="https://github.com/ruxnlabs/guesthouse">Guesthouse</a> (ruxnlabs) · <a href="https://github.com/sandeulo/Matriochka/releases">historique des versions</a> · <a href="https://github.com/sandeulo/Matriochka/issues">signaler un problème</a></sub>
 </p>
