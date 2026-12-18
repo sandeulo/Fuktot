@@ -184,7 +184,7 @@ Matriochka est un projet personnel, sans lien officiel avec Guesthouse ni avec r
 
 [**Kliq**](https://github.com/sandeulo/Kliq) — des macros souris et clavier pour Windows, simples et sans installation : un bouton ou une touche déclenche toute une suite d'actions à ta place.
 
-[**Plein Cadre**](https://github.com/sandeulo/PleinCadre) — une extension Chrome toute simple : un clic sur l'icône et la vidéo prend tout l'onglet, un autre clic et la page revient comme avant.
+[**Focus**](https://github.com/sandeulo/Focus) — une extension Chrome toute simple : un clic sur l'icône et la vidéo prend tout l'onglet, un autre clic et la page revient comme avant.
 
 ---
 
