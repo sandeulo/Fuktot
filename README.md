@@ -93,7 +93,6 @@
 | 📋 | **Copier-coller** | Du texte, dans les deux sens |
 | 🔊 | **Son de la machine** | Ce que joue la machine sort sur ton PC. Désactivable dans les réglages |
 | 🔔 | **Clignotement** | Quand une fenêtre de la machine demande ton attention, son écran clignote dans la barre des tâches du PC, même en plein écran |
-| 📂 | **Glisser-déposer** | Des fichiers et des dossiers, de ton PC vers la machine |
 | 🌐 | **Réseau au choix** | Par la connexion du PC, ou par la carte de ton choix (Ethernet, Wi-Fi, téléphone) |
 | 🗂️ | **Plusieurs machines** | Les démarrer en un clic, les cloner, leur donner un nom et une couleur |
 | ⌨️ | **Raccourci par machine** | Une combinaison de touches (par exemple `Ctrl + Alt + 1`) qui affiche tout de suite l'écran de cette machine, même depuis une autre fenêtre |
